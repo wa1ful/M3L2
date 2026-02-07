@@ -134,4 +134,4 @@ if __name__ == '__main__':
     manager = DB_Manager(DATABASE)
     #manager.create_tables()
     #manager.default_insert()
-    manager.insert_project[([1, "Проект-1", "https://github.com/", 1])]
+    manager.insert_project([(1, "Проект-1", "https://github.com/wa1ful/M3L2", 1)])
